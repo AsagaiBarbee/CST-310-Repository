@@ -1,0 +1,1 @@
+// glad_symbols.c placeholder
